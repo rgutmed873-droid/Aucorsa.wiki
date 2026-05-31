@@ -41,6 +41,9 @@ Selecciona la fila y pulsa **Borrar**.
 
 - En está imagen si en la pestaña de arriba le damos añadir en cualquiera de las otras pestañas que tiene el menú pero en este caso seguimos con bus y por lo tanto nos aparecerá un nueva ventana en el que poder introducir nuevos datos para un bus
 <img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 17" src="https://github.com/user-attachments/assets/3e97d410-b993-4587-bf0d-5c151cd63b76" />
+- En la siguiente imagen para comprobar la pestaña de Route que es la tabla que tiene las relaciones ternarias se ha comprobado también añadiendo una ruta en la que se pueda guardar en la base de datos con los diferentes datos de las otras tres tablas
 <img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 37" src="https://github.com/user-attachments/assets/71416716-6a71-427c-8f7f-5d5853d6386d" />
+- Aquí vamos a comprobar como la pestaña Lugar vamos a modificar los datos y a guardarlos en la propia base de datos pero ante todo que no hay ningún tipo de error que no se pueda subsanar
 <img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 56" src="https://github.com/user-attachments/assets/1376d615-13c7-4cb5-95ed-e186402c2978" />
+- Por último esta pestaña se abre cuando le das doble click en algún conductor de nuestra base de datos y se nos abre una nueva ficha de conductor para editarla en ella podemos cargar la foto del propio conductor al igual que los nuevos datos que se le asignen a ese conductor
 <img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 11 00 14" src="https://github.com/user-attachments/assets/dd7e8307-ad54-48f9-a830-b4b13f773dca" />
