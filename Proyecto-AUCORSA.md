@@ -36,8 +36,10 @@ Selecciona la fila y pulsa **Borrar**.
 - **Imagen no visible**: asegúrate de que la carpeta `Imagenes/` existe y el archivo se copió correctamente.
 
 ## Imágenes del uso de la Aplicación
-
+- En está imagen se puede ver que lo primero que nos muestra la aplicación es los datos de los diferentes Buses que es la primera pestaña que nos coge la aplicación
 <img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 02" src="https://github.com/user-attachments/assets/62050ef0-bd30-4543-924f-0e349e596ef9" />
+
+- En está imagen si en la pestaña de arriba le damos añadir en cualquiera de las otras pestañas que tiene el menú pero en este caso seguimos con bus y por lo tanto nos aparecerá un nueva ventana en el que poder introducir nuevos datos para un bus
 <img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 17" src="https://github.com/user-attachments/assets/3e97d410-b993-4587-bf0d-5c151cd63b76" />
 <img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 37" src="https://github.com/user-attachments/assets/71416716-6a71-427c-8f7f-5d5853d6386d" />
 <img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 56" src="https://github.com/user-attachments/assets/1376d615-13c7-4cb5-95ed-e186402c2978" />
