@@ -1,3 +1,4 @@
+
 # Manual de Usuario de Aucorsa
 
 ## Pantalla principal
@@ -33,3 +34,11 @@ Selecciona la fila y pulsa **Borrar**.
 ## Solución de problemas
 - **Error de conexión (1001)**: revisa que MySQL esté activo y las credenciales en `ConnectionBBDD.java`.
 - **Imagen no visible**: asegúrate de que la carpeta `Imagenes/` existe y el archivo se copió correctamente.
+
+## Imágenes del uso de la Aplicación
+
+<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 02" src="https://github.com/user-attachments/assets/62050ef0-bd30-4543-924f-0e349e596ef9" />
+<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 17" src="https://github.com/user-attachments/assets/3e97d410-b993-4587-bf0d-5c151cd63b76" />
+<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 37" src="https://github.com/user-attachments/assets/71416716-6a71-427c-8f7f-5d5853d6386d" />
+<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 10 59 56" src="https://github.com/user-attachments/assets/1376d615-13c7-4cb5-95ed-e186402c2978" />
+<img width="1599" height="899" alt="WhatsApp Image 2026-05-30 at 11 00 14" src="https://github.com/user-attachments/assets/dd7e8307-ad54-48f9-a830-b4b13f773dca" />
